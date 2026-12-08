@@ -1,5 +1,5 @@
-tag v1.2.1
-commit 4803f23eb9f726e071999f5310eb7b39ff71fbd9
+tag v1.2.2
+commit 5dacf4f84b4f488495dcf7b593c10807b7123048
 tree abf83004701c4b733e8e2da669eadb88a318efb9
 signer aames
-vendored 2026-11-10
+vendored 2026-12-09
